@@ -63,7 +63,7 @@ service elasticsearch start
 ```
 
 ```
-git clone https://github.com/ebollens/casa-on-rails.git
+git clone https://github.com/ucla/casa-on-rails.git
 cd casa-on-rails
 bundle
 npm install
