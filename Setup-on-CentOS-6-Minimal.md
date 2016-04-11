@@ -65,7 +65,7 @@ service elasticsearch start
 ```
 git clone https://github.com/ucla/casa-on-rails.git
 cd casa-on-rails
-bundle
+bundle install
 npm install
 bundle exec blocks build
 ```
