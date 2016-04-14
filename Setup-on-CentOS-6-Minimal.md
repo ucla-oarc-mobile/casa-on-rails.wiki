@@ -108,5 +108,5 @@ bundle exec bin/rake db:seed
 To run the app:
 
 ```
-bundle exec rails server -d -p 8080 -e production
+bin/rails server -d -p 8080 -e production
 ```
